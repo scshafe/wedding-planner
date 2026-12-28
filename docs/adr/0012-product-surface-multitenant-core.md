@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-25
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-25-phase-12-product-surface-multitenant-core.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-25-phase-12-product-surface-multitenant-core.md`)
 - **Scope:** Phase 12 — the fifth domain `@wedding-planner/product`: the `tenant` + `wedding`
   aggregates (JSON Schema contracts 14 & 15), the white-label `theme`, and the tenant-isolation
   boundary (`TenantContext` + `TenantContextResolver` + `TenantScopedRepository` + `TenantStore` +

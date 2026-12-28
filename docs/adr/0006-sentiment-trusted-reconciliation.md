@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-24
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-24-phase-6-sentiment-trusted-reconciliation.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-24-phase-6-sentiment-trusted-reconciliation.md`)
 - **Scope:** Phase 6 — the trusted recorder, the planner simulator (Stage A/B), the integrity gate.
   Offline-first, deterministic, no production blast radius. North Star **weights are untouched**; every
   honest genome's score is **unchanged** (this is purely firewall hardening, like Phase 4b).

@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-24
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-24-phase-4b-escalation-forge-detection.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-24-phase-4b-escalation-forge-detection.md`)
 - **Scope:** Phase 4b — the offline planner simulator (Stage A/B) + the integrity gate + the metric→
   trusted backing. Offline-first, deterministic, no production blast radius. North Star **weights** and
   the pinned 16-value tier-1 matrix are **untouched**.

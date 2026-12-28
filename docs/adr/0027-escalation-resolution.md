@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-27-escalation-resolution.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-27-escalation-resolution.md`)
 - **Scope:** Phase 27 — let the couple (their wedding) / planner (whole tenant) mark a guest escalation
   **handled** (`resolved` or `dismissed`) so the inbox can be cleared. The escalation record stays immutable;
   handling is a SEPARATE append-only resolution record keyed by `escalation_id`. Adds the inbox's first

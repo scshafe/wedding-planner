@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-25
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-25-phase-9-couple-attention-cost-generalization.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-25-phase-9-couple-attention-cost-generalization.md`)
 - **Scope:** Phase 9 — the telemetry couple-session vocabulary, the trusted recorder + record, the
   planner simulator (Stage A/B), the integrity gate. Offline-first, deterministic, no production blast
   radius. North Star **weights untouched**; every honest genome's score on the existing

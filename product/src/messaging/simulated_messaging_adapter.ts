@@ -21,7 +21,7 @@ import {
  *
  * It models a provider that always accepts a send and reports happy delivery, and quotes a fixed per-channel
  * COGS. Swapping in a real provider adapter is a drop-in (the no-lock-in property) AND the human-reserved
- * crossing — this adapter is the line we build up to, never across (CLAUDE.md: a real provider sending real
+ * crossing — this adapter is the line we build up to, never across (AGENTS.md: a real provider sending real
  * texts is tier-2 guest-comms).
  *
  * TRUST boundary it sits behind: nothing here is authoritative for billing. The `provider_message_ref` it

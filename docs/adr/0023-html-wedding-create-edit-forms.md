@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-23-html-wedding-forms.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-23-html-wedding-forms.md`)
 - **Scope:** Phase 23 — give the themed white-label web console **browser FORMS** to create a wedding (planner) and
   edit one (planner any / couple own), including the Phase-22 optional logistics fields. This is the
   **wedding-mutation analogue of the Phase-21 guest forms** ([[planner-guest-management-and-csrf]]) and reuses that

@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-19-guest-inbound-edge.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-19-guest-inbound-edge.md`)
 - **Scope:** Phase 19 — rung +1 of the human-set guest-facing messaging channel
   ([[guest-messaging-channel-is-a-roadmap-goal]]). It builds the **inbound HTTP edge**: a provider webhook
   delivers a guest's text, the platform resolves the guest, a deterministic offline responder answers from the

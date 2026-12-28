@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-25
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-25-phase-10-vision-match-quality-capstone.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-25-phase-10-vision-match-quality-capstone.md`)
 - **Scope:** Phase 10 — the telemetry value surface (`category.vision.aligned`, `vision_match_rate`), the
   trusted recorder + record, the planner simulator (Stage A/B), the integrity gate (8th effect kind), and
   the metric→component layer (`quality`). Offline-first, deterministic, no production blast radius. North

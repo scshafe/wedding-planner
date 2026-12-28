@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-30
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-30-phase-38-conversation-transcript.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-30-phase-38-conversation-transcript.md`)
 - **Scope:** Phase 38 — a READ-ONLY, per-conversation **chronological transcript** of ONE guest escalation: the
   original question, every reply turn (operator AND the Phase-35 bi-directional `guest` follow-ups) and every
   status transition (resolved / dismissed / reopened, with who + when), interleaved by time into a single

@@ -2,7 +2,7 @@
 #
 # Build the offline product-surface image locally. Producing the image is in-scope; RUNNING IT FOR REAL
 # (registry push, real hosting, DNS, secrets, real tenants/payments/comms) is the human-reserved crossing
-# (CLAUDE.md operations exception #4). This script NEVER pushes. The `docker run` recipe below is commented
+# (AGENTS.md operations exception #4). This script NEVER pushes. The `docker run` recipe below is commented
 # out on purpose — a human runs it to demo locally.
 #
 # Usage:  ./scripts/docker_build.sh [image-tag]      (default tag: wedding-planner-product:local)

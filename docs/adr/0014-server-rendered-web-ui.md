@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-14-server-rendered-web-ui.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-14-server-rendered-web-ui.md`)
 - **Scope:** Phase 14 — the customer-facing product surface's first human-facing rung: a server-rendered,
   themed, white-label HTML console (`ProductWebUi`) over the Phase-13 JSON pipeline, plus a combined Node
   `http` adapter (`createProductWebUiServer`). Offline-first (zero new runtime deps, **no client

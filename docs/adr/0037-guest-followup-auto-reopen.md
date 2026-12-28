@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-29
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-29-phase-37-guest-followup-auto-reopen.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-29-phase-37-guest-followup-auto-reopen.md`)
 - **Scope:** Phase 37 — when a guest texts a follow-up question that the responder cannot answer (`escalated`)
   and their most-recent escalation in their CURRENTLY-BOUND wedding is effective-**`resolved`**, the inbound
   edge now **auto-reopens that escalation** (appends a `reopened` transition attributed `resolved_by:'guest'`)

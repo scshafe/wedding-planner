@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-25-clear-to-absent-logistics-sentinel.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-25-clear-to-absent-logistics-sentinel.md`)
 - **Scope:** Phase 25 — let a planner **clear** one of the four optional guest-visible logistics fields
   (`ceremony_time` / `venue_name` / `parking_info` / `dress_code`) back to **absent**, from the browser edit
   form and the JSON `PUT`. The top-ranked, most-cited open product deferral from Phase 23. **No new schema, no

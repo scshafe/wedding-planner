@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-30-planner-billing-usage-view.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-30-planner-billing-usage-view.md`)
 - **Scope:** Phase 30 — surface the metered-pricing reality to the **customer**. The platform already meters
   per-message usage (Phase 18/20) and bills it into the `BillingLedger`, but the tenant could never *see* it:
   `billingView` is **operator-only** (`/admin/.../billing`). Give the planner a read-only view of their OWN

@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-33-account-home-overview.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-33-account-home-overview.md`)
 - **Scope:** Phase 33 — give the product surface a **front door**. The feature-rich views built so far (weddings
   CRUD, guest CRUD, the guest-messaging channel, the escalation inbox, billing read/pay/history, strategy) lived
   as **siloed `?view=…` spokes** behind a flat link strip on a bare wedding list. This rung makes the default

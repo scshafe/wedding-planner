@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "AI wedding planner that improves and operates itself under a team of agents. This workspace is the running code for the offline core (Phase 1); see docs/adr/ for the stack decision and .claude/plans/ for the build plan.",
+  "description": "AI wedding planner that improves and operates itself under a team of agents. This workspace is the running code for the offline core (Phase 1); see docs/adr/ for the stack decision and docs/plans/ for the build plan.",
   "workspaces": [
     "shared",
     "telemetry",

@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-34-multi-turn-reply-thread.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-34-multi-turn-reply-thread.md`)
 - **Scope:** Phase 34 — make the guest-escalation inbox a real conversation surface. Until now a console reply
   (Phase 28) sent exactly ONE metered message per escalation and AUTO-resolved it, so an operator got one shot
   per question. This rung **decouples reply from resolve**: an operator (planner/couple) can send **multiple

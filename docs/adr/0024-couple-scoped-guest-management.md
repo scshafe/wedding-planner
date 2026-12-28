@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-24-couple-scoped-guest-management.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-24-couple-scoped-guest-management.md`)
 - **Scope:** Phase 24 — resolve the Phase-21 tripwire by giving a **couple** a resource-scoped slice of the
   guest-management surface: **list and remove the guests of the one wedding they are bound to**. `register`
   stays planner-only. This is the guest analogue of `wedding_authorizer`'s couple-vs-planner resource decision.

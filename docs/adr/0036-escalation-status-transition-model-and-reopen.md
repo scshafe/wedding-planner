@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-29
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-29-phase-36-escalation-reopen.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-29-phase-36-escalation-reopen.md`)
 - **Scope:** Phase 36 — let a HANDLED guest escalation (`resolved`/`dismissed`) return to the **Open** inbox
   via an explicit operator **reopen** action, so an operator who closed a question prematurely (or wants to
   send another reply turn) can re-open it instead of being stuck. This required replacing the single-record,

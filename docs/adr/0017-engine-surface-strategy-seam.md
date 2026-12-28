@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-17-engine-surface-strategy-seam.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-17-engine-surface-strategy-seam.md`)
 - **Scope:** Phase 17 — the first connection between the two halves of the system. For sixteen phases the
   inward-facing self-improvement loop (Phases 1–11, which optimize a `StrategyGenome`) and the customer-facing
   product surface (Phases 12–16) never touched. This phase surfaces the loop's **champion strategy** as

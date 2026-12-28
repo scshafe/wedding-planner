@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-32-planner-billing-activity-log.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-32-planner-billing-activity-log.md`)
 - **Scope:** Phase 32 — give the planner an **itemized** view of their billing. Phase 30 (ADR 0030) showed the
   aggregate account (plan, usage count + spend, owed balance); Phase 31 (ADR 0031) let them pay it down. This rung
   surfaces the individual **financial line items** behind those totals — every charge and payment, newest-first —

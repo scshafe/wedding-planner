@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-29-reply-transcript.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-29-reply-transcript.md`)
 - **Scope:** Phase 29 — make the escalation inbox show the **question → answer transcript**. Phase 28 let a
   couple/planner reply to an escalated guest, but it persisted only that a send *happened* (the meter), **not
   what was said** — so after replying the operator saw a bare "Resolved by couple" with no record of their own

@@ -2,7 +2,7 @@
 
 The product surface (Phases 12–16) packages as a locally-runnable, offline-first Docker image that boots into
 a themed, demoable wedding-planner tenant. **Building and running it locally is in-scope. Going live —
-registry push, real hosting, DNS, secrets, real tenants/payments/comms — is human-reserved (CLAUDE.md
+registry push, real hosting, DNS, secrets, real tenants/payments/comms — is human-reserved (AGENTS.md
 operations exception #4). This image is never pushed or deployed by an agent.**
 
 ## Build

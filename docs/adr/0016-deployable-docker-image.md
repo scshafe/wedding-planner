@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-16-deployable-docker-image.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-16-deployable-docker-image.md`)
 - **Scope:** Phase 16 — the final rung of the human-set product arc (12 domain core → 13 HTTP/auth →
   14 web UI → 15 onboarding/billing → **16 image**). Package the offline product surface (Phases 12–15) as a
   locally-runnable, demoable, **launch-ready** Docker image: a composition root that wires every store +

@@ -7,7 +7,7 @@ import type { Channel, InboundWebhook } from '@wedding-planner/shared'
  * exists so a real provider can NEVER lock the domain in: the four operations the channel needs —
  * `send`, `deliveryStatus`, `inbound`, `costReport` — are declared here in PROVIDER-AGNOSTIC,
  * CHANNEL-AGNOSTIC terms, and a second adapter can be dropped in with zero domain change. That
- * substitutability IS the anti-lock-in property (CLAUDE.md: avoid vendor lock-in).
+ * substitutability IS the anti-lock-in property (AGENTS.md: avoid vendor lock-in).
  *
  * NO CARRIER CONCEPTS cross this boundary. There is no Twilio SID, no E.164 parsing, no message-segment
  * count, no provider-proprietary field. A recipient is an OPAQUE `recipient_ref`; the provider's handle for

@@ -4,7 +4,7 @@
 # web app that boots into a themed, demoable tenant. Onboarding / billing / comms are offline simulations.
 #
 # Producing this image is in-scope. RUNNING IT FOR REAL — registry push, real hosting, DNS, secrets, real
-# tenants/payments/comms — is the human-reserved crossing (CLAUDE.md operations exception #4). Do not push
+# tenants/payments/comms — is the human-reserved crossing (AGENTS.md operations exception #4). Do not push
 # this image to a registry or deploy it. Build it and run it locally to demo.
 #
 # The operator credential is NEVER baked in: there is no ARG/ENV WP_OPERATOR_TOKEN here. It is injected at
@@ -52,7 +52,7 @@ COPY product/ ./product/
 
 # The SchemaRegistry eagerly loads all 16 JSON Schema contracts from disk (across every workspace) the first
 # time validation runs (the demo seed). Ship just the schemas/ dirs of the other four workspaces — benign
-# contract JSON, NOT their source or tests. (.dockerignore keeps node_modules / .git / .claude / ops / tests
+# contract JSON, NOT their source or tests. (.dockerignore keeps node_modules / .git / .agents / ops / tests
 # / *.local.md out of the context entirely; the COPYs above are the second belt.)
 COPY telemetry/schemas/ ./telemetry/schemas/
 COPY eval-harness/schemas/ ./eval-harness/schemas/

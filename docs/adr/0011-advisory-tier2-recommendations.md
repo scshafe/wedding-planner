@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-25
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-25-phase-11-advisory-tier2-recommendations.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-25-phase-11-advisory-tier2-recommendations.md`)
 - **Scope:** Phase 11 — the `AdvisoryProposer` (a tier-2-only exploration proposer), `runAdvisoryLoop`
   (a wrapper around the existing engine), the advisory plan-side corpus, and the `PromotableRecommendation`
   report. Offline-first, deterministic, no production blast radius. The auto-landing tier-1 loop is

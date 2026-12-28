@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-20-messaging-money-north-star.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-20-messaging-money-north-star.md`)
 - **Scope:** Phase 20 — the **scoring half of the guest-messaging channel's pricing constraint**
   ([[guest-messaging-channel-is-a-roadmap-goal]], constraint 1). Phases 18–19 built the metered, margin-priced
   PRODUCT side (the meter bills the tenant per accepted send). This rung builds the **inward** side: per-message

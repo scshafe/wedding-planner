@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-29
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-29-phase-35-guest-reply-correlation.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-29-phase-35-guest-reply-correlation.md`)
 - **Scope:** Phase 35 — close the deferred half of multi-turn. Until now every inbound guest message the
   platform could not answer (`escalated`) opened a **fresh** escalation, so a guest texting a follow-up while
   their question was still OPEN spawned a *second* escalation. This rung makes an inbound `escalated` follow-up
@@ -124,5 +124,5 @@ three-way sender label avoids mislabeling a guest turn as "Couple") and is never
   cross-wedding / cross-guest exploit, no cost-amplification, no stored-XSS.
 - **Deferred:** answered-follow-up threading; a correlation time-window; reopening a resolved escalation.
 
-See `.claude/memory/guest-reply-thread-correlation.md` and
-`.claude/plans/2026-06-29-phase-35-guest-reply-correlation.md`.
+See `.agents/memory/guest-reply-thread-correlation.md` and
+`docs/plans/2026-06-29-phase-35-guest-reply-correlation.md`.
