@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-25
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-25-phase-13-http-api-auth-session.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-25-phase-13-http-api-auth-session.md`)
 - **Scope:** Phase 13 — the customer-facing product surface's transport edge: a pure HTTP request
   handler (`ProductApi`) over a 5-stage pipeline, a thin Node `http` socket adapter
   (`createProductApiServer`), and the **simulated auth/session** layer (`Principal`, `SessionStore`,

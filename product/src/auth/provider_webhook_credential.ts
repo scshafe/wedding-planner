@@ -11,7 +11,7 @@ import { ProductError } from '../product_error'
  * and tenant-LESS: there is ONE provider integration for the whole platform, so the credential authenticates
  * "this is our provider", and the TENANT is established downstream by the route `:slug` + the per-tenant
  * guest registry, never by this credential. (A per-tenant webhook secret would imply per-tenant provider
- * accounts — a carrier concept that must not leak into the domain; CLAUDE.md: avoid vendor lock-in.)
+ * accounts — a carrier concept that must not leak into the domain; AGENTS.md: avoid vendor lock-in.)
  *
  * Why a SHARED SECRET and not a browser CSRF token: the inbound webhook is server-to-server from the
  * provider, not a browser form post — its anti-forgery guard is a bearer secret the provider presents, not a

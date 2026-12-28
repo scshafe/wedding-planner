@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-15-onboarding-billing-sim.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-15-onboarding-billing-sim.md`)
 - **Scope:** Phase 15 — give the tenant lifecycle a **driver** and the tenant a **real birth**. A simulated,
   operator-gated provisioning + billing layer that creates a tenant (lands it in `onboarding`) and drives
   `onboarding → active → suspended → active` through modeled billing events. Adds a third trust tier (a

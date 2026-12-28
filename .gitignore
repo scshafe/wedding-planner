@@ -5,10 +5,10 @@
 
 # Local session state — not shared (lock files, machine-local notes)
 *.local.md
-.claude/*.lock
+.agents/*.lock
 # EXCEPTION: the handoff IS the autonomous loop's continuation state — it must travel with the repo
 # so a fresh clone (e.g. on the build server) can pick up where the last run left off. Committed.
-!.claude/handoff.local.md
+!.agents/handoff.local.md
 
 # Dependencies / build output (forward-looking, once implementation starts)
 node_modules/
@@ -32,4 +32,4 @@ deploy/stack/state/
 !deploy/stack/.env.example
 
 # Keep implementation plans under version control:
-# .claude/plans/ is intentionally NOT ignored.
+# docs/plans/ is intentionally NOT ignored.

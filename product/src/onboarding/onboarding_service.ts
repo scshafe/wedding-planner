@@ -12,7 +12,7 @@ import { type TenantStore } from '../tenant/tenant_store'
  * (∅ → onboarding → active → suspended → active), recording the matching billing events as it goes. It
  * gives the `onboarding`/`suspended` lifecycle states (which the resolver fails closed on) a DRIVER, and
  * replaces direct `TenantStore.create()` test-fixture births with a real provisioning flow. Everything is
- * offline: no real money, no real provisioning (CLAUDE.md rail).
+ * offline: no real money, no real provisioning (AGENTS.md rail).
  *
  * A LEGAL-TRANSITION GUARD is the load-bearing invariant: `TenantStore.setLifecycleStatus` validates only
  * the TARGET enum, not the edge, so an unguarded double-`activate` (or suspend-an-onboarding) would record

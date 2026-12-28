@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-26-guest-escalation-inbox.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-26-guest-escalation-inbox.md`)
 - **Scope:** Phase 26 — record a guest's `escalated` question (one the platform could not answer) in a per-tenant,
   wedding-scoped inbox, and let the couple (their wedding) + planner (whole tenant) READ it (JSON `GET
   /t/:slug/escalations` + a themed `?view=escalations` page). Closes the guest→couple loop. **Read-only;**

@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-21-planner-guest-management-and-csrf.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-21-planner-guest-management-and-csrf.md`)
 - **Scope:** Phase 21 — the guest-messaging channel's **product-surface operability** rung
   ([[guest-messaging-channel-is-a-roadmap-goal]]). Both human-set channel constraints were already DONE
   (no-vendor-lock-in: Phase 18; pricing + North-Star scoring: Phases 18+20), so this rung adds no new safety

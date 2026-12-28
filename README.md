@@ -1,11 +1,11 @@
 # Wedding Planner
 
 > ## 🤖 This repository is entirely agent-managed
-> It is **built, maintained, and operated by autonomous AI agents** (Claude Code) running on a
-> schedule — humans set the goals and the safety rails; agents own the engineering. A team of agent
+> It is **built and maintained by coding agents**. Humans set the goals and the safety rails;
+> agents own the engineering. A team of agent
 > roles (builder, SRE, triage, feedback, synthetic users, reporter) works the GitHub issue backlog
 > toward [`ROADMAP.md`](ROADMAP.md): each change lands through a pull request with CI green, and
-> merging deploys. **If you are a Claude session, read [`AGENTS.md`](AGENTS.md) first.** How the loop
+> merging deploys. **Coding agents: read [`AGENTS.md`](AGENTS.md) first.** How the loop
 > runs is in [`ops/AUTONOMOUS_OPERATION.md`](ops/AUTONOMOUS_OPERATION.md).
 
 An AI wedding planner + guest-communication service that handles a wedding top-to-bottom — venue,
@@ -68,7 +68,7 @@ additive-only review gate, the L0–L4 who-watches-whom DAG) and the eval→prod
 ([`agent-operations/trusted_evidence_channel.md`](agent-operations/trusted_evidence_channel.md):
 verifying path ≠ acting path, signed liveness that fails closed, key custody outside every agent). The
 autonomous loop advances `main` when green; where the last run left off is in
-[`.claude/handoff.local.md`](.claude/handoff.local.md).
+[`.agents/handoff.local.md`](.agents/handoff.local.md).
 
 **The customer-facing product surface — now under construction.** Everything above is the *engine*:
 how the system scores, measures, and improves itself. For this to be the **business** it is meant to
@@ -107,7 +107,7 @@ verify; **it is never pushed — going live stays human-reserved**. See
 [`docs/adr/0014`](docs/adr/0014-server-rendered-web-ui.md),
 [`docs/adr/0015`](docs/adr/0015-onboarding-billing-simulation.md),
 [`docs/adr/0016`](docs/adr/0016-deployable-docker-image.md) (run recipe:
-[`docs/RUNNING_THE_IMAGE.md`](docs/RUNNING_THE_IMAGE.md)), and the boundary in [`CLAUDE.md`](CLAUDE.md).
+[`docs/RUNNING_THE_IMAGE.md`](docs/RUNNING_THE_IMAGE.md)), and the boundary in [`AGENTS.md`](AGENTS.md).
 
 **Also open / earlier threads:**
 - **A guest-facing messaging channel** *(roadmap goal)* — wedding guests text the AI (SMS/WhatsApp/…) for
@@ -116,7 +116,7 @@ verify; **it is never pushed — going live stays human-reserved**. See
   adapters — no vendor lock-in) with **usage-metered pricing** (messaging is metered, so it extends the
   flat-monthly price book and feeds the North-Star cost term). Built offline-first; a real provider sending
   real texts stays human-reserved (guest comms is tier-2). See
-  [`CLAUDE.md`](CLAUDE.md) and `.claude/memory/guest-messaging-channel-is-a-roadmap-goal.md`.
+  [`AGENTS.md`](AGENTS.md) and `.agents/memory/guest-messaging-channel-is-a-roadmap-goal.md`.
 - The **action→surface/scope map** — trusted config mapping an operational action to its blast-radius
   surface and each role to a machine-checkable scope; the ops analogue of
   [`loop-orchestrator/risk_tier_derivation.md`](loop-orchestrator/risk_tier_derivation.md), required

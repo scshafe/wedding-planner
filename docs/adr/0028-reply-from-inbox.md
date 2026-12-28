@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-28-reply-from-inbox.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-28-reply-from-inbox.md`)
 - **Scope:** Phase 28 — let the couple (their wedding) / planner (whole tenant) **answer an escalated guest
   directly from the inbox**. The operator types a reply; the platform sends it to the guest's `from_ref` over
   the guest's channel through `MessagingService.send` (**metered + billed** — the FIRST time the meter fires
@@ -124,5 +124,5 @@ console reply and a guest reply meter/bill through one ledger.
   resolution-state read before the send; one shared frozen miss; deterministic `reply:${id}` key;
   commit-after-success; CSRF at the web layer only.
 
-See `.claude/memory/reply-from-inbox.md`, ADR 0027 (the resolution this reply records), ADR 0018 (the metered
-firewall), and `.claude/plans/2026-06-28-phase-28-reply-from-inbox.md`.
+See `.agents/memory/reply-from-inbox.md`, ADR 0027 (the resolution this reply records), ADR 0018 (the metered
+firewall), and `docs/plans/2026-06-28-phase-28-reply-from-inbox.md`.

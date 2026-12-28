@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-23
 - **Decider:** the building agent (this is an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-23-build-out-phase-1.md` Step 1)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-23-build-out-phase-1.md` Step 1)
 - **Scope:** Phase 1 — the offline core only (telemetry substrate → ledger + trusted recorder →
   deterministic gates + North Star scoring → minimal offline loop). No production blast radius.
 

@@ -11,6 +11,8 @@ node_modules
 
 # The autonomous-agent operational surface — internal state, never product runtime.
 .claude
+.agents
+docs/plans
 ops
 docs
 agent-operations/src

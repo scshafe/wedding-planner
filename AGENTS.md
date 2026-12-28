@@ -1,7 +1,6 @@
 # AGENTS.md — wedding-planner
 
-The agent contract for this repository. `CLAUDE.md` imports it (`@AGENTS.md`); references to
-"CLAUDE.md" in the README, plans, memory and the Dockerfile mean this file.
+The agent contract for this repository.
 
 ## The project at a glance
 
@@ -37,17 +36,17 @@ The agent contract for this repository. `CLAUDE.md` imports it (`@AGENTS.md`); r
   tests use injected fakes, no real services.
 - **Related:** `deploy/stack/` (the stack), scshafe/infra `docs/platform/agent-deploy.md` (the
   runner lane) and `stacks/wedding-planner/host.conf`; `docs/adr/` (decisions);
-  `ops/` (the autonomous loop, human-reserved); `.claude/` (handoff, plans, memory).
+  `ops/` (the autonomous loop, human-reserved); `.agents/` (handoff, roles, memory) and `docs/plans/`.
 
 ---
 
-## The operating contract (moved from CLAUDE.md) — this repository is ENTIRELY agent-managed
+## The operating contract — this repository is ENTIRELY agent-managed
 
 **Read this first, every session.** This project is built, maintained, and operated **entirely by AI
-agents** (autonomous Claude Code). It is a testbed for autonomous agent build-out: humans set the
+agents**. It is a testbed for autonomous agent build-out: humans set the
 goals and the safety rails; **agents own every engineering and direction decision** — stack,
 structure, design, sequencing, what to build next. Do not wait for human approval on engineering
-choices. (See `.claude/memory/agents-own-buildout-decisions.md`.)
+choices. (See `.agents/memory/agents-own-buildout-decisions.md`.)
 
 A scheduled loop of agent roles (builder, SRE, triage, feedback, synthetic users, reporter) runs this
 repo unattended; `ops/AUTONOMOUS_OPERATION.md` explains it. **GitHub Issues are the backlog and the
@@ -76,7 +75,7 @@ co-equal with the self-improvement loop. Everything so far is the engine; this i
   (operations exception #4). Build up to the line; never cross it, and never simulate having crossed it.
 - **It's on the horizon; you own the timing and the engineering.** Sequence it yourself (finish
   in-flight threads or pivot when you judge it the higher-value move); own the stack/structure/design
-  as always. See `.claude/memory/customer-facing-product-surface-is-a-first-class-goal.md`.
+  as always. See `.agents/memory/customer-facing-product-surface-is-a-first-class-goal.md`.
 
 **A named capability on this roadmap (human-set 2026-06-26) — a guest-facing messaging channel.** Wedding
 guests text the AI (SMS / WhatsApp / …) to get info, updates, and answers (RSVP, logistics, Q&A). The
@@ -89,30 +88,30 @@ trades real money; **(2) avoid vendor lock-in** — the provider sits behind a p
 (send/inbound/delivery-status/cost-report) with swappable, offline-**simulated** adapters and no
 carrier-specific concepts in the domain. Build it offline and demoable; a real provider sending real texts
 is the human-reserved crossing (guest comms is tier-2). See
-`.claude/memory/guest-messaging-channel-is-a-roadmap-goal.md`.
+`.agents/memory/guest-messaging-channel-is-a-roadmap-goal.md`.
 
 ## On every session, do this
 
 1. **Orient.** Read `ROADMAP.md`, then the issues (`gh issue list`; what is `status:in-progress`,
-   `status:ready`, `status:needs-owner`), then the durable knowledge in `.claude/memory/` (read
-   `.claude/memory/MEMORY.md` first; it indexes the rest). `.claude/handoff.local.md` carries
+   `status:ready`, `status:needs-owner`), then the durable knowledge in `.agents/memory/` (read
+   `.agents/memory/MEMORY.md` first; it indexes the rest). `.agents/handoff.local.md` carries
    interactive-session context; a loop role's continuity lives on its issue and PR.
 2. **Pick the work.** A loop role follows its prompt in `ops/loop/roles/`. In an interactive
    session, do what the owner asks; otherwise take the best `status:ready` issue, as the builder
-   would. Work bigger than one PR gets a plan in `.claude/plans/` and follow-up issues.
+   would. Work bigger than one PR gets a plan in `docs/plans/` and follow-up issues.
 3. **Verify and commit per step.** `npm run build && npm test && npm run lint` must pass before you
    commit. Work on a branch — **never commit to `main` directly**: land through a PR with CI green
    (the "Verify and landing" section below), one change at a time, and watch the deploy.
-4. **Use the review sub-agents in `.claude/agents/` for consequential work**: `security-reviewer`
+4. **Use the review sub-agents in `.agents/roles/` for consequential work**: `security-reviewer`
    (trust boundaries: isolation, auth, CSRF, persistence, public routes), `test-reviewer` (test
    strategy), `architecture-reviewer` (modules, ports, schemas, migrations). For statistics, use a
    general-purpose agent with a statistician's lens. Apply their must-fix findings before landing.
 5. **Maintain memory.** When you learn something durable and non-obvious (a load-bearing invariant, a
-   correction, a decision rationale), add a file under `.claude/memory/` and index it in
-   `.claude/memory/MEMORY.md`, then commit it — that store is the portable, canonical knowledge that
+   correction, a decision rationale), add a file under `.agents/memory/` and index it in
+   `.agents/memory/MEMORY.md`, then commit it — that store is the portable, canonical knowledge that
    travels with the repo.
 6. **Stop cleanly.** At a clean stopping point, leave the state where the next agent will look: a
-   comment on the issue (where you stopped, what is next), and `.claude/handoff.local.md` for
+   comment on the issue (where you stopped, what is next), and `.agents/handoff.local.md` for
    context an interactive session needs. Do not invent risky busywork.
 
 ## The safety rails (these are human-set; do not weaken them)
@@ -152,10 +151,10 @@ clock/ids (no ambient time/RNG). The repo already embodies these; match the surr
 - `ROADMAP.md` — the product direction and milestones (the triage agent keeps it current).
 - GitHub Issues on `scshafe/wedding-planner` — the backlog and the system of record.
 - `README.md` — the system the agents are building (four domains + the recursive loop).
-- `.claude/handoff.local.md` — interactive-session context (committed).
-- `.claude/plans/` — implementation plans for work bigger than one PR.
-- `.claude/memory/` — durable cross-session knowledge (committed, portable).
-- `.claude/agents/` — the review sub-agents.
+- `.agents/handoff.local.md` — interactive-session context (committed).
+- `docs/plans/` — implementation plans for work bigger than one PR.
+- `.agents/memory/` — durable cross-session knowledge (committed, portable).
+- `.agents/roles/` — the review sub-agents.
 - `ops/` — how the autonomous loop runs (human-reserved); `ops/AUTONOMOUS_OPERATION.md` explains it,
   `ops/loop/` holds the runner, role prompts, prechecks, timers and the dashboard builder.
 - `docs/adr/` — architecture decision records.

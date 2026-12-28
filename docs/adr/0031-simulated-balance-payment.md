@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-28
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-28-phase-31-simulated-balance-payment.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-28-phase-31-simulated-balance-payment.md`)
 - **Scope:** Phase 31 — make the planner's billing page **interactive**. Phase 30 (ADR 0030) gave the planner a
   read-only view of their owed balance; this rung lets them **settle** it — a simulated payment recorded as a
   `payment` event — over JSON `POST /t/:slug/billing` and a CSRF-gated **Pay** form on the existing

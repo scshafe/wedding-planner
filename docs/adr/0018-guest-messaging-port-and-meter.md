@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-26
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-26-phase-18-messaging-port-and-meter.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-26-phase-18-messaging-port-and-meter.md`)
 - **Scope:** Phase 18 — the **foundational rung** of the human-set guest-facing messaging channel
   ([[guest-messaging-channel-is-a-roadmap-goal]]). It builds the **provider boundary** (a provider-agnostic
   `MessagingPort` + an offline simulated adapter) and the **meter** (usage-metered, margin-priced tenant

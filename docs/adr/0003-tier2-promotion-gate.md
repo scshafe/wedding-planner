@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-24
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-24-phase-4a-tier2-promotion-gate.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-24-phase-4a-tier2-promotion-gate.md`)
 - **Scope:** Phase 4a — the offline loop's promotion seam only. Offline-first, deterministic, no
   production blast radius. North Star weights and the simulator are **untouched** (no new dynamics).
 - **Supersedes nothing.** It SEQUENCES the escalation work that [[second-genome-knob-must-stay-tier1]]

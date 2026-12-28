@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-27
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-27-phase-22-richer-guest-visible-facts.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-27-phase-22-richer-guest-visible-facts.md`)
 - **Scope:** Phase 22 — making the now-operable guest-messaging channel ([[guest-messaging-channel-is-a-roadmap-goal]])
   actually *useful*. Both human-set channel constraints were already done (Phases 18+20), so this rung adds no new
   channel safety machinery; it grows the **guest-visible fact model** so the Phase-19 responder answers real logistics

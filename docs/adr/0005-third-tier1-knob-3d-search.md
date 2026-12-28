@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-24
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-24-phase-5-third-tier1-knob-3d-search.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-24-phase-5-third-tier1-knob-3d-search.md`)
 - **Scope:** Phase 5 — the strategy_genome schema + risk map, the offline planner simulator (Stage A/B),
   the SearchProposer, and the loop keystone. Offline-first, deterministic, no production blast radius.
   North Star **weights** are untouched; the pinned tier-1 **b=0 matrix slice is byte-identical** to the

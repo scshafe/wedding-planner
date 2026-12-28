@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-06-24
 - **Decider:** the building agent (an agent-owned engineering decision per
-  [[agents-own-buildout-decisions]] and `.claude/plans/2026-06-24-phase-3-generalize-the-search.md`)
+  [[agents-own-buildout-decisions]] and `docs/plans/2026-06-24-phase-3-generalize-the-search.md`)
 - **Scope:** Phase 3 — the offline optimizer only. Offline-first, deterministic, no production blast
   radius. North Star **weights** untouched (only the simulator/corpus constants were tuned, pinned by
   the matrix test).
@@ -29,7 +29,7 @@ the search. The tempting escalate-to-couple knob is `commitment_autonomy` (tier-
 trusted outcome (a forge surface). We rejected it and chose `reminder_spacing`: the temporal twin of
 cadence (bounded flow/timing → `planning_flow_orchestration`, tier-1) that **manufactures no outcome**
 (a guest still resolves only if its ground-truth need is met). See
-`.claude/memory/second-genome-knob-must-stay-tier1.md`.
+`.agents/memory/second-genome-knob-must-stay-tier1.md`.
 
 ### D2 — `reminder_spacing` is REQUIRED (re-baseline all genome hashes)
 
